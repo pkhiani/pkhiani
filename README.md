@@ -1,6 +1,6 @@
 ### Hey, I'm Pavan 👋
 
-I'm a **product expert who builds monetizable products for industry experts and creators**: people with deep knowledge or a loyal audience who want a product that turns it into revenue.
+I'm a **Product Manager building AI systems for experts & creators**: people with deep knowledge or a loyal audience who want a product that turns it into revenue.
 
 🧭 I take products from idea to launch to revenue: strategy, design, build, pricing  
 🤖 I ship fast with AI: tools, web apps, mobile apps, paid platforms  
@@ -29,12 +29,14 @@ That's the part I bring: the product judgment from launching my own products, pl
 
 ### 🚀 Products I've Shipped
 
-- 📈 **[Asymmetrix](https://asymmetrix.xyz)**: AI stock research that surfaces social signals and trade analysis to find 10x stocks early. *Investing research turned into an AI tool.*
-- 🧠 **[PM Prep](https://pmprep.xyz)**: Practice real product management interview scenarios with personalized feedback. *PM know-how turned into a self-serve platform.*
 - 🏆 **[Well Earned](https://apps.apple.com/us/app/well-earned-earn-screen-time/id6757367210)**: iOS habit tracker and screen time blocker where you earn your screen time.
+- 📈 **[Asymmetrix](https://asymmetrix.xyz)**: AI stock research that surfaces social signals and trade analysis to find 10x stocks early.
+- 🐱 **[Creatorify](https://creatorify.io)**: Marketplace where brands find X creators, launch campaigns, and measure the revenue they generate.
+- 👔 **[Prosper Jobs](https://prosperjobs.io)**: AI recruitment that gives you a ranked shortlist for every job, instead of reading every CV.
+- ⚽ **[VibeScores](https://vibescores.xyz)**: Football score prediction league across 10 competitions.
 
 ---
 
 ### 📫 Have expertise or an audience? Let's build your product.
 
-💼 [LinkedIn](https://www.linkedin.com/in/pavan-khiani/) · 🔗 [linktree](https://linktr.ee/pavankhiani)
+🌐 [pavankhiani.xyz](https://pavankhiani.xyz/?utm_source=github) · 💼 [LinkedIn](https://www.linkedin.com/in/pavan-khiani/) · 𝕏 [@pavan_khi](https://x.com/pavan_khi)
